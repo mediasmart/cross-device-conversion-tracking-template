@@ -106,7 +106,7 @@ if (!eventId){
 // Only event 1 is limited to once per page. Events 2 to 5 are deduplicated in the backend,
 // so they must be sent even if event 1 was already sent on the same page.
 const isFirstEvent = ['2', '3', '4', '5'].indexOf(eventNumber) == -1;
-const storageKey = 'mediasmart-ctv-tracking#' + eventId;
+const storageKey = 'mediasmart-ctv-tracking';
 
 if (isFirstEvent && templateStorage){
     const userSeen = templateStorage.getItem(storageKey);
