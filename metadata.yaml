@@ -15,6 +15,8 @@
 homepage: "https://www.mediasmart.io"
 documentation: "https://help.mediasmart.io/"
 versions:
+  - sha: 3cfc4054470884041a1a0fb0ab1b316e6af8472d
+    changeNotes: Send events 2-5 when event 1 already fired on the page
   - sha: 78de112a847e4d9242a1403371347d87e5932cac
     changeNotes: Update documentation link
   - sha: 7ac887725f92a41a07bd5482d85cc2e2ad3aa2b4
